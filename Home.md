@@ -6,7 +6,7 @@
 
 Vocaleaf is a personalized children's storybook app that lets a parent create stories for a child, generate custom illustrations, and optionally narrate each page in a cloned parent voice. The experience is designed to feel simple on the surface while keeping the underlying system private, structured, and resilient.
 
-![Vocaleaf dashboard hero](images/dashboard-hero.png)
+![Vocaleaf dashboard hero](https://github.com/saurabhsingh13nov/Vocaleaf/blob/main/wiki/images/dashboard-hero.png)
 
 ## Why it stands out
 
@@ -28,9 +28,9 @@ Vocaleaf is a personalized children's storybook app that lets a parent create st
 
 The product flow is intentionally direct: sign in, choose a child, shape the story, and let the background workers handle the long-running generation. The result is a story library that feels more like a reading app than a prompt console.
 
-![Story creation flow](images/story-create.png)
+![Story creation flow](https://github.com/saurabhsingh13nov/Vocaleaf/blob/main/wiki/images/story-create.png)
 
-![Narration-led autoplay](images/autoplay-live.png)
+![Narration-led autoplay](https://github.com/saurabhsingh13nov/Vocaleaf/blob/main/wiki/images/autoplay-live.png)
 
 ## What exists today
 
